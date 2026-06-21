@@ -1,539 +1,1311 @@
-<!DOCTYPE html>
-<html lang="id">
+<html lang="id" style="" class="js no-touch history boxshadow csstransforms3d csstransitions video svg webkit chrome win sticky-header-enabled sticky-header-negative translated-ltr"><head>
+    <!-- Basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-<head>
-	<!-- Basic -->
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Kesehatan Pelabuhan</title>
+    <meta name="description" content="SINKARKES">
+    <meta name="author" content="Ardi Soebrata">
+    <meta name="keywords" content="Kesehatan Pelabuhan, Kementerian Kesehatan, Republik Indonesia">
 
-	<title>Sistem Informasi Kesehatan Pelabuhan</title>
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="https://sinkarkes.kemkes.go.id/assets/img/favicons/apple-touch-icon.png?v=BGGrN6p0zJ">
+    <link rel="icon" type="image/png" href="https://sinkarkes.kemkes.go.id/assets/img/favicons/favicon-32x32.png?v=BGGrN6p0zJ" sizes="32x32">
+    <link rel="icon" type="image/png" href="https://sinkarkes.kemkes.go.id/assets/img/favicons/favicon-16x16.png?v=BGGrN6p0zJ" sizes="16x16">
+    <link rel="manifest" href="https://sinkarkes.kemkes.go.id/assets/img/favicons/manifest.json?v=BGGrN6p0zJ">
+    <link rel="mask-icon" href="https://sinkarkes.kemkes.go.id/assets/img/favicons/safari-pinned-tab.svg?v=BGGrN6p0zJ" color="#40ada6">
+    <link rel="shortcut icon" href="https://sinkarkes.kemkes.go.id/assets/img/favicons/favicon.ico?v=BGGrN6p0zJ">
+    <meta name="apple-mobile-web-app-title" content="Simkespel">
+    <meta name="application-name" content="Simkespel">
+    <meta name="msapplication-config" content="https://sinkarkes.kemkes.go.id/assets/img/favicons/browserconfig.xml?v=BGGrN6p0zJ">
+    <meta name="theme-color" content="#40ada6">
 
-	<meta name="description" content="SINKARKES">
-	<meta name="author" content="Ardi Soebrata">
-	<meta name="keywords" content="Kesehatan Pelabuhan, Kementerian Kesehatan, Republik Indonesia">
 
-	<!-- Favicon -->
-	<link rel="shortcut icon" href="assets/img/favicons/favicon.ico">
-	<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon8877.png">
+    <!-- Web Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/simple-line-icons/css/simple-line-icons.min.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/owl.carousel/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/owl.carousel/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/magnific-popup/magnific-popup.min.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/rs-plugin/css/settings.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/rs-plugin/css/layers.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/vendor/rs-plugin/css/navigation.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/../vendor/select2/select2.css" media="screen">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/simple-lists.css" media="screen">
 
-	<!-- Web Fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light"
-		rel="stylesheet" type="text/css">
+    <!-- Theme CSS -->
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/portal/theme.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/portal/theme-elements.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/portal/theme-blog.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/portal/theme-shop.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/portal/theme-animate.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/portal/skin.css">
+    <link rel="stylesheet" href="https://sinkarkes.kemkes.go.id/assets/css/portal/custom.css">
 
-	<!-- Vendor CSS -->
-	<link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="assets/vendor/simple-line-icons/css/simple-line-icons.min.css">
-	<link rel="stylesheet" href="assets/vendor/owl.carousel/assets/owl.carousel.min.css">
-	<link rel="stylesheet" href="assets/vendor/owl.carousel/assets/owl.theme.default.min.css">
-	<link rel="stylesheet" href="assets/vendor/magnific-popup/magnific-popup.min.css">
+    <!-- Head Libs -->
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/modernizr/modernizr.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery/jquery.min.js"></script>
 
-	<!-- Theme CSS -->
-	<link rel="stylesheet" href="assets/css/portal/theme.css">
-	<link rel="stylesheet" href="assets/css/portal/theme-elements.css">
-	<link rel="stylesheet" href="assets/css/portal/theme-animate.css">
 
-	<!-- Skin CSS -->
-	<link rel="stylesheet" href="assets/css/portal/skin.css">
+<!-- PRINT STYLES INJECTED BY ASSISTANT: ensure print output matches original site -->
+<style>
+/* Ensure background colors/images are printed */
+html, body, .icv {
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
 
-	<!-- Theme Custom CSS -->
-	<link rel="stylesheet" href="assets/css/portal/custom.css">
+/* Page size and margins for A4 */
+@page { size: A4; margin: 10mm 12mm; }
+@media print {
+  /* Hide UI elements not needed in print */
+  header, footer, .header, .header-body, .header-container, .header-row, .header-column,
+  .header-nav, .header-search, .header-logo, .navbar, .header-btn-collapse-nav,
+  .breadcrumb, form, input, select, button, .btn, .btn-primary, .col-md-offset-4, .row > .col-md-offset-4,
+  .search, .site-footer, #footer, .footer, .main-header, .main-footer, .sidebar, .sidebar-menu,
+  .container .input-group, .header-social-icons, .header-nav-main {
+    display: none !important;
+    visibility: hidden !important;
+  }
 
-	<!-- Head Libs -->
-	<script src="assets/vendor/modernizr/modernizr.min.js"></script>
-</head>
+  /* Make certificate area fill page nicely */
+  body, html { background: white !important; margin: 0; padding: 0; }
+  .main { padding: 0 !important; }
+  .icv { 
+    display: block !important;
+    width: 100% !important;
+    max-width: 794px !important; /* A4 width at 96dpi approximation */
+    margin: 0 auto !important;
+    box-shadow: none !important;
+    background: linear-gradient(36deg, rgba(141,178,227,1) 1%, rgba(245,225,159,1) 15%) !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Watermark visibility */
+  .icv .watermark {
+    opacity: 0.18 !important;
+    display: block !important;
+  }
+
+  /* Ensure fonts and spacing look consistent */
+  .icv * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  .icv-header h3 { font-size: 20px !important; }
+  .icv-table th, .icv-table td { font-size: 11px !important; }
+
+  /* Avoid page breaks inside certificate */
+  .icv, .icv * { page-break-inside: avoid !important; }
+
+  /* Remove margins around printed page */
+  body { margin: 0; padding: 0; }
+
+  /* Force images to print */
+  img { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+
+  /* Hide result-block wrapper padding */
+  #result-block { margin: 0 !important; padding: 0 !important; }
+}
+
+
+</style>
+
+
+<!-- END PRINT STYLES -->
+<style id="speechify-theme">:root { --speechify-bg-prim-w-b: #000000;
+--speechify-bg-prim-w-110: #121212;
+--speechify-bg-prim-w-100: #1f1f1f;
+--speechify-bg-prim-w-90: #262626;
+--speechify-bg-prim-w-80: #2e2e2e;
+--speechify-bg-prim-w-70: #363636;
+--speechify-bg-prim-inv-b-w: #ffffff;
+--speechify-bg-prim-cta: #4759f7;
+--speechify-bg-sec-0-110: #121212;
+--speechify-bg-sec-0-100: #1f1f1f;
+--speechify-bg-sec-0-90: #262626;
+--speechify-bg-sec-0-80: #2e2e2e;
+--speechify-bg-sec-0-70: #363636;
+--speechify-bg-sec-inv-100-0: #f5f5f5;
+--speechify-bg-sec-cta: #5c6ae5;
+--speechify-bg-tert-10-90: #262626;
+--speechify-bg-tert-10-80: #2e2e2e;
+--speechify-bg-tert-10-70: #363636;
+--speechify-bg-tert-20-60: #3d3d3d;
+--speechify-bg-tert-inv-60-20: #e0e0e0;
+--speechify-bg-tert-inv-80-10: #ececec;
+--speechify-bg-accent: #3d3d3d;
+--speechify-bg-blue: #262940;
+--speechify-bg-alert: #3d2c13;
+--speechify-bg-success: #0b2e18;
+--speechify-bg-crit: #3d1513;
+--speechify-bg-dimmer: rgba(0, 0, 0, 0.4);
+--speechify-sf-prim-cta: #4759f7;
+--speechify-sf-prim-cta-hov: #4454e3;
+--speechify-sf-prim-cta-pres: #3d4ac4;
+--speechify-sf-prim-w-b: #000000;
+--speechify-sf-prim-hov-w-b: #121212;
+--speechify-sf-prim-pres-w-b: #262626;
+--speechify-sf-prim-w-110: #121212;
+--speechify-sf-prim-hov-w-110: #1f1f1f;
+--speechify-sf-prim-pres-w-110: #2e2e2e;
+--speechify-sf-prim-w-100: #1f1f1f;
+--speechify-sf-prim-hov-w-100: #262626;
+--speechify-sf-prim-pres-w-100: #363636;
+--speechify-sf-prim-w-90: #262626;
+--speechify-sf-prim-hov-w-90: #2e2e2e;
+--speechify-sf-prim-pres-w-90: #3d3d3d;
+--speechify-sf-prim-w-80: #2e2e2e;
+--speechify-sf-prim-hov-w-80: #363636;
+--speechify-sf-prim-pres-w-80: #3d3d3d;
+--speechify-sf-sec-0-110: #121212;
+--speechify-sf-sec-hov-0-110: #1f1f1f;
+--speechify-sf-sec-pres-0-110: #2e2e2e;
+--speechify-sf-sec-0-100: #1f1f1f;
+--speechify-sf-sec-hov-0-100: #262626;
+--speechify-sf-sec-pres-0-100: #363636;
+--speechify-sf-sec-0-90: #262626;
+--speechify-sf-sec-hov-0-90: #363636;
+--speechify-sf-sec-pres-0-90: #3d3d3d;
+--speechify-sf-sec-0-80: #2e2e2e;
+--speechify-sf-sec-hov-0-80: #363636;
+--speechify-sf-sec-pres-0-80: #3d3d3d;
+--speechify-sf-act-electric-blue: #8894fe;
+--speechify-sf-act-blue: #262940;
+--speechify-sf-act-blue-80: #2e2e2e;
+--speechify-sf-act-blue-70: #363636;
+--speechify-sf-act-blue-60: #3d3d3d;
+--speechify-sf-crit: #eb3830;
+--speechify-sf-crit-hov: #d4362f;
+--speechify-sf-crit-pres: #bd342d;
+--speechify-sf-prim-cta-electric-w: #ffffff;
+--speechify-sf-prim-cta-hov-electric-w: #f5f5f5;
+--speechify-sf-prim-cta-pres-electric-w: #ececec;
+--speechify-brdr-prim-10-100: #1f1f1f;
+--speechify-brdr-prim-10-80: #2e2e2e;
+--speechify-brdr-prim-inv-80-10: #ececec;
+--speechify-brdr-prim-hov: #363636;
+--speechify-brdr-prim-foc: #ffffff;
+--speechify-brdr-prim-cta: #5c6ae5;
+--speechify-brdr-sec-20-60: #3d3d3d;
+--speechify-brdr-sec-cta: #5c6ae5;
+--speechify-brdr-tert-40-50: #9f9f9f;
+--speechify-brdr-quat-30-70: #363636;
+--speechify-brdr-blue: #8894fe;
+--speechify-brdr-crit: #eb3830;
+--speechify-icn-txt-white: #ffffff;
+--speechify-icn-txt-black: #000000;
+--speechify-icn-txt-prim: #ffffff;
+--speechify-icn-txt-prim-inv: #000000;
+--speechify-icn-txt-sec: #9f9f9f;
+--speechify-icn-txt-tert: #7a7a7a;
+--speechify-icn-txt-quat: #3d3d3d;
+--speechify-icn-txt-prim-electric: #5c6ae5;
+--speechify-icn-txt-accent: #ffffff;
+--speechify-icn-txt-blue: #8894fe;
+--speechify-icn-txt-success: #23ae75;
+--speechify-icn-txt-alert: #e68600;
+--speechify-icn-txt-crit: #eb3830;
+--speechify-hglt-prim: var(--speechify-hglt-green-prim);
+--speechify-hglt-sec: var(--speechify-hglt-green-sec);
+--speechify-hglt-hov-sec: #2c2d2ebf;
+--speechify-logo-speechify-logo: #ffffff;
+--speechify-logo-speechify-logo-txt: #ffffff;
+--speechify-hglt-default-prim: #5666f0;
+--speechify-hglt-default-sec: #444766;
+--speechify-hglt-pink-prim: #ab21be;
+--speechify-hglt-pink-sec: #5f4064;
+--speechify-hglt-red-prim: #b82929;
+--speechify-hglt-red-sec: #663231;
+--speechify-hglt-orange-prim: #a36319;
+--speechify-hglt-orange-sec: #4c3921;
+--speechify-hglt-green-prim: #218359;
+--speechify-hglt-green-sec: #254b3f;
+--speechify-bg-toolbar-preview: #35363A;
+--speechify-toolbar-star-icon: #F1F3F4;
+--speechify-toolbar-preview-background: #35363A;
+--speechify-toolbar-preview-color: #F1F3F4;
+--speechify-toolbar-spacer-background: #202124;
+--speechify-toolbar-spacer-color: #F1F3F4;
+--speechify-toolbar-separator: #4B4C4C;
+--speechify-hglt-prim-light: #5de9a5;
+--speechify-hglt-sec-light: #c7fde8;
+--speechify-hglt-prim-dark: #218359;
+--speechify-hglt-sec-dark: #254b3f; }</style><link type="text/css" rel="stylesheet" charset="UTF-8" href="https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.zZZZhVqDDCw.L.W.O/am=BBBAEw/d=0/rs=AN8SPfpg2wPCELPSNQ-JdhuRpXMrWQt6Ow/m=el_main_css"></head>
 
 <body>
-	<div class="body">
-		<header id="header"
-			data-plugin-options='{"stickyEnabled": true, "stickyEnableOnBoxed": true, "stickyEnableOnMobile": true, "stickyStartAt": 57, "stickySetTop": "-57px", "stickyChangeLogo": true}'>
-			<div class="header-body">
-				<div class="header-container container">
-					<div class="header-row">
-						<div class="header-column">
-							<div class="header-logo">
-								<a href="index.html">
-									<img src="assets/img/SINKARKES.png" alt="KEMENKES - SIMKESPEL" height="90"
-										data-sticky-height="55" data-sticky-top="45">
-								</a>
-							</div>
-						</div>
-						<div class="header-column">
-							<div class="header-row">
-								<div class="header-search hidden-xs">
-									<form id="searchForm" action="https://sinkarkes.kemkes.go.id/portal" method="get">
-										<div class="input-group">
-											<input type="text" class="form-control" name="q" id="q"
-												placeholder="Search..." required>
-											<span class="input-group-btn">
-												<button class="btn btn-default" type="submit"><i
-														class="fa fa-search"></i></button>
-											</span>
-										</div>
-									</form>
-								</div>
-							</div>
-							<div class="header-row">
-								<div class="header-nav">
-									<button class="btn header-btn-collapse-nav" data-toggle="collapse"
-										data-target=".header-nav-main">
-										<i class="fa fa-bars"></i>
-									</button>
-									<div
-										class="header-nav-main header-nav-main-effect-1 header-nav-main-sub-effect-1 collapse">
-										<nav>
-											<ul class="nav nav-pills" id="mainNav">
-												<li class="dropdown active">
-													<a href="index.html" class="dropdown-toggle">Pelayanan</a>
-													<ul class="dropdown-menu">
-														<li><a href="index.html">Registrasi Vaksinasi Internasional</a>
-														</li>
-														<li><a href="index.html">Layanan Kapal</a></li>
-														<li><a href="index.html">Deklarasi Pos Lintas Batas Negara</a>
-														</li>
-														<li><a href="index.html">Layanan Izin Sakit dan Laik Terbang</a>
-														</li>
-														<li class="active"><a href="index.html">Cek Nomor Dokumen</a>
-														</li>
-													</ul>
-												</li>
-												<li class="dropdown">
-													<a href="index.html" class="dropdown-toggle">IHR</a>
-													<ul class="dropdown-menu">
-														<li><a href="index.html">Berita</a></li>
-														<li><a href="index.html">Referensi</a></li>
-													</ul>
-												</li>
-												<li class="dropdown">
-													<a href="index.html" class="dropdown-toggle">Berita</a>
-													<ul class="dropdown-menu">
-														<li><a href="index.html">Berita Nasional</a></li>
-														<li><a href="index.html">Berita Dunia</a></li>
-														<li><a href="index.html">Berita Seputar Balai Karkes</a></li>
-														<li><a href="index.html">Pengumuman</a></li>
-														<li><a href="index.html">Kegiatan</a></li>
-													</ul>
-												</li>
-												<li class="dropdown">
-													<a href="index.html" class="dropdown-toggle">Peraturan</a>
-													<ul class="dropdown-menu">
-														<li><a href="index.html">Regulasi Presiden</a></li>
-														<li><a href="index.html">Peraturan Pemerintah</a></li>
-														<li><a href="index.html">Regulasi Menteri Kesehatan</a></li>
-														<li><a href="index.html">Regulasi Menteri Lainnya</a></li>
-														<li><a href="index.html">Regulasi Dirjen P2P</a></li>
-														<li><a href="index.html">Regulasi Dirjen Kemkes Lainnya</a></li>
-														<li><a href="index.html">Regulasi Dirjen Lainnya</a></li>
-														<li><a href="index.html">UU & Peraturan Lainnya</a></li>
-														<li><a href="index.html">Referensi & Peraturan</a></li>
-														<li><a href="index.html">International Health Regulations</a>
-														</li>
-													</ul>
-												</li>
-												<li><a href="index.html">Profil Balai Karkes</a></li>
-												<li><a href="index.html">Visi Misi</a></li>
-												<li><a href="index.html">Faskes</a></li>
-											</ul>
-										</nav>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</header>
+    <div class="body">
+        <header id="header" data-plugin-options="{&quot;stickyEnabled&quot;: true, &quot;stickyEnableOnBoxed&quot;: true, &quot;stickyEnableOnMobile&quot;: true, &quot;stickyStartAt&quot;: 57, &quot;stickySetTop&quot;: &quot;-57px&quot;, &quot;stickyChangeLogo&quot;: true}" style="min-height: 125px;">
+            <div class="header-body" style="top: 0px;">
+                <div class="header-container container">
+                    <div class="header-row">
+                        <div class="header-column">
+                            <div class="header-logo" style="width: 284px; height: 90px;">
+                                <a href="https://sinkarkes.kemkes.go.id/portal/welcome">
+                                    <img src="https://sinkarkes.kemkes.go.id/assets/img/SINKARKES.png" alt="KEMENKES - SIMKESPEL" height="90" data-sticky-height="55" data-sticky-top="45" style="top: 0px; height: 90px;">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="header-column">
+                            <div class="header-row">
+                                <div class="header-search hidden-xs">
+                                    <form id="searchForm" action="https://sinkarkes.kemkes.go.id/portal" method="get">
+                                        <div class="input-group">
+                                            <input type="text" class="form-control" name="q" id="q" placeholder="Mencari..." required="">
+                                            <span class="input-group-btn">
+                                                <button class="btn btn-default" type="submit"><i class="fa fa-search"></i></button>
+                                            </span>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div class="header-row">
+                                <div class="header-nav">
+                                    <button class="btn header-btn-collapse-nav" data-toggle="collapse" data-target=".header-nav-main">
+                                        <i class="fa fa-bars"></i>
+                                    </button>
+                                    <ul class="header-social-icons social-icons hidden-xs">
 
-		<div role="main" class="main">
-			<section class="page-header page-header-custom-background mb-none" data-stellar-background-ratio="0"
-				style="background-image: url(assets/img/slide-cek-dokumen.jpg);">
-				<div class="container">
-					<div class="row">
-						<div class="col-md-12">
-							<h1><i class="fa fa-check-square-o"></i> Cek Dokumen</h1>
-						</div>
-					</div>
-				</div>
-			</section>
-		</div>
+                                    </ul>
+                                    <div class="header-nav-main header-nav-main-effect-1 header-nav-main-sub-effect-1 collapse">
+                                        <nav>
+                                            <ul class="nav nav-pills" id="mainNav">
+                                                <li class="dropdown active"><a href="https://sinkarkes.kemkes.go.id/vaksinasi_int/vaksinasi_int_public/add" class="dropdown-toggle">Pelayanan<i class="fa fa-caret-down"></i></a>
+                                                    <ul class="dropdown-menu">
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/vaksinasi_int/vaksinasi_int_public/add">Registrasi
+                                                                Vaksinasi Internasional</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/portal/welcome/pelayanan_kapal">Layanan
+                                                                Kapal</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/portal/welcome/pelayanan_plbdn">Deklarasi
+                                                                Pos Lintas Batas Negara</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/portal/layanan_penumpang/index">Layanan
+                                                                Izin Sakit dan Laik Terbang</a></li>
+                                                        <li class=" active"><a href="https://sinkarkes.kemkes.go.id/welcome/check_document">Cek
+                                                                Nomor Dokumen</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="dropdown"><a href="https://sinkarkes.kemkes.go.id/#" class="dropdown-toggle"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">DIA</font></font><i class="fa fa-caret-down"></i></a>
+                                                    <ul class="dropdown-menu">
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/ihr/news_public"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Berita</font></font></a>
+                                                        </li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/ihr/ihr_public">Referensi</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="dropdown"><a href="https://sinkarkes.kemkes.go.id/news/news_public/index" class="dropdown-toggle"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Berita</font></font><i class="fa fa-caret-down"></i></a>
+                                                    <ul class="dropdown-menu">
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/news/news_public/index">Berita
+                                                                Nasional</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/news/news_public/index/beritadunia"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Berita Dunia</font></font></a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/news/news_public/index/berita">Berita
+                                                                Seputar Balai Karkes</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/pengumuman/pengumuman_public/index"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Pengumuman</font></font></a>
+                                                        </li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/events/events_public/index"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Kegiatan</font></font></a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="dropdown"><a href="https://sinkarkes.kemkes.go.id/reference/reference_public/index" class="dropdown-toggle"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Aturan</font></font><i class="fa fa-caret-down"></i></a>
+                                                    <ul class="dropdown-menu">
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/regulasipresiden">Regulasi
+                                                                Presiden</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/pp">Peraturan
+                                                                Pemerintah</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/regulasimenkes">Regulasi
+                                                                Menteri Kesehatan</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/regulasilainnya">Regulasi
+                                                                Menteri Lainnya</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/regulasip2pl">Regulasi
+                                                                Dirjen P2P</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/regulasikemkes">Regulasi
+                                                                Dirjen Kemkes Lainnya</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/regulasidirjen">Regulasi
+                                                                Dirjen Lainnya</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/uu">UU
+                                                                &amp; Peraturan Lainnya</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/welcome/reference_public/kategori/referensi">Referensi
+                                                                &amp; Peraturan</a></li>
+                                                        <li class=""><a href="https://sinkarkes.kemkes.go.id/ihr/ihr_public/index">International
+                                                                Health Regulations</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class=""><a href="https://sinkarkes.kemkes.go.id/kkp/kkp_public">Profil
+                                                        Balai Karkes</a></li>
+                                                <li class=""><a href="https://sinkarkes.kemkes.go.id/portal/profil/visi_misi">Visi
+                                                        Misi</a></li>
+                                                <li class=""><a href="https://sinkarkes.kemkes.go.id/portal/rumah_sakit">Faskes</a>
+                                                </li>
+                                                <li class=""><a href="https://sinkarkes.kemkes.go.id/auth/login"><i class="fa fa-user"></i> Login</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div role="main" class="main">
+            <section class="page-header page-header-custom-background mb-none" data-stellar-background-ratio="0" style="background-image: url(https://sinkarkes.kemkes.go.id/assets/img/slide-cek-dokumen.jpg);">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <h1><i class="fa fa-check-square-o"></i> Cek Dokumen</h1>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-		<section class="section section-default mt-none">
-			<div class="container">
-				<div class="heading heading-border heading-bottom-border heading-primary">
-					<h3 class="heading-primary">Apa Itu Cek Nomor Dokumen?</h3>
-				</div>
-				<p>Cek nomor dokumen adalah fitur untuk memastikan keaslian dokumen/sertifikat yang dikeluarkan dan
-					terdaftar pada database sertifikat nasional Balai Kekarantinaan Kesehatan Republik Indonesia.</p>
+            <section class="section section-default mt-none">
+                <div class="container">
+                    <div class="heading heading-border heading-bottom-border heading-primary">
+                        <h3 class="heading-primary">Apa Itu Cek Nomor Dokumen?</h3>
+                    </div>
+                    <p>Cek nomor dokumen adalah sebuah fitur yang kami sediakan untuk memastikan keaslian dokumen atau
+                        sertifikat yang dikeluarkan dan telah terdaftar pada database sertifikat nasional Balai
+                        Kekarantinaan Kesehatan Republik Indonesia.</p>
+                    <div class="heading heading-border heading-bottom-border heading-primary">
+                        <h3 class="heading-primary">Tata Cara Pencarian</h3>
+                    </div>
+                    <ol class="list list-ordened list-ordened-style-3 list-primary">
+                        <li class="appear-animation fadeInUp appear-animation-visible" data-appear-animation="fadeInUp" data-appear-animation-delay="0">Pilih Dokumen atau
+                            Sertifikat yang akan dicek pada kolom pilihan Jenis Dokumen</li>
+                        <li class="appear-animation fadeInUp appear-animation-visible" data-appear-animation="fadeInUp" data-appear-animation-delay="300" style="animation-delay: 300ms;">Masukan No Registrasi
+                            untuk Buku Kesehatan Kapal atau Nomor
+                            ICV pada kolom Nomor Dokumen/IMO No/Barcode untuk melakukan pengecekan keaslian Dokumen</li>
+                        <li class="appear-animation fadeInUp appear-animation-visible" data-appear-animation="fadeInUp" data-appear-animation-delay="600" style="animation-delay: 600ms;">Masukan Barcode yang
+                            tertera pada sertifikat pada kolom
+                            Nomor Dokumen/IMO No/Barcode untuk melakukan pengecekan Sertifikat Lainnya</li>
+                        <li class="appear-animation fadeInUp appear-animation-visible" data-appear-animation="fadeInUp" data-appear-animation-delay="900" style="animation-delay: 900ms;">Lalu klik tombol Cari yang
+                            terdapat dibawah kolom Nomor
+                            Dokumen/IMO No/Barcode </li>
+                    </ol>
+                </div>
+            </section>
 
-				<div class="heading heading-border heading-bottom-border heading-primary">
-					<h3 class="heading-primary">Tata Cara Pencarian</h3>
-				</div>
-				<ol class="list list-ordened list-ordened-style-3 list-primary">
-					<li>Pilih jenis dokumen pada kolom pilihan Jenis Dokumen</li>
-					<li>Masukkan No Registrasi atau Nomor ICV pada kolom Nomor Dokumen</li>
-					<li>Masukkan Barcode yang tertera pada sertifikat</li>
-					<li>Klik tombol Cari untuk melakukan pengecekan</li>
-				</ol>
-			</div>
-		</section>
+            <div class="container">
+                <form class="form-horizontal">
+                    <div class="form-group">
+                        <label class="col-md-4 control-label">Jenis Dokumen</label>
+                        <div class="col-md-8">
+                            <select name="jenis_dokumen" id="jenis_dokumen" class="form-control"><option value="">--Pilih--</option><option value="icv" selected=""><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ICV</font></font></option><option value="icv_haji"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ICV Haji</font></font></option><option value="phqc"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">PHQC</font></font></option><option value="izin_karantina_cop"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Izin Karantina COP</font></font></option><option value="buku_kesehatan_kapal">Buku Kesehatan Kapal</option><option value="sertifikat_sanitasi_kapal">Sertifikat Sanitasi Kapal (SSCEC, SSCC)</option><option value="pengujian_kesehatan">Pengujian Kesehatan</option><option value="pengawasan_obat_alkes">Pengawasan Obat-obatan dan Alkes Kapal</option><option value="pengawasan_kualitas_air">Pengawasan Kualitas Air</option><option value="sertifikat_laik_terbang">Sertifikat Laik Terbang</option><option value="higienis_jasa_boga">Higienis Jasa Boga</option><option value="sertifikat_sanitasi_sailing">Sertifikat Sanitasi Kapal Sailing Permit</option><option value="izin_lalu_lintas_jenazah">Izin Lalu Lintas Jenazah</option><option value="izin_lalu_lintas_orang_sakit">Izin Lalu Lintas Orang Sakit</option><option value="health_certificate"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Sertifikat Kesehatan</font></font></option><option value="kontraindikasi"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Kontraindikasi</font></font></option></select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-md-4 control-label">Nomor Dokumen/IMO No/Barcode/No. Porsi</label>
+                        <div class="col-md-8">
+                            <input type="text" id="no_dokumen" name="no_dokumen" class="form-control" value="E25-4874002323">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-offset-4 col-md-8">
+                            <a href="" id="btn_cari" class="btn btn-primary"><i class="fa fa-search"></i>
+                                Cari</a>
+                                
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <section class="section section-default">
+                <div class="container">
+                    <div id="result-block" style="display: block;">
+                        <style>
+                            .icv {
+                                /* margin: 0 auto; */
+                                margin: 20px auto;
+                                padding: 20px;
+                                background-color: #f5e19f;
+                                position: relative;
+                                background: rgb(141, 178, 227);
+                                border-radius: 8px;
+                                background: linear-gradient(36deg, rgba(141, 178, 227, 1) 1%, rgba(245, 225, 159, 1) 15%);
+                                 overflow:hidden;
+                                 font-family: 'Arial', sans-serif;
+                                 box-shadow: 0 5px 10px rgba(0,0,0,0.1);
 
-		<div id="sertifikat-wrapper">
-			<!-- TEMPLATE SERTIFIKAT DIMASUKKAN DI SINI -->
-			<style>
-				.icv {
-					padding: 20px;
-					position: relative;
-					background: linear-gradient(36deg, rgba(141, 178, 227, 1) 1%, rgba(245, 225, 159, 1) 15%)
-				}
 
-				.icv .watermark {
-					position: absolute;
-					top: 50%;
-					left: 50%;
-					transform: translate(-50%, -50%);
-					height: 230px;
-					opacity: .2;
-					filter: grayscale(100%) brightness(80%) contrast(120%)
-				}
+                            }
 
-				.icv-header {
-					text-align: center
-				}
+                            .icv .watermark {
+                                position: absolute;
+                                top: 50%;
+                                left: 50%;
+                                transform: translate(-50%, -50%);
+                                height: 230px;
+                                opacity: 0.2;
+                                filter: grayscale(100%) brightness(80%) contrast(120%);
+                            }
 
-				.icv-header img {
-					margin-right: 10px
-				}
+                            .icv-header {
+                                text-align: center;
+                            }
 
-				.icv-header div {
-					margin-bottom: 5px
-				}
+                            .icv-header img {
+                                margin-right: 10px;
+                            }
 
-				.icv-header h3 {
-					margin-top: 19px;
-					margin-bottom: 0;
-					font-size: 18px;
-					font-weight: 700;
-					line-height: 1.3
-				}
+                            .icv-header div {
+                                margin-bottom: 5px;
+                            }
 
-				.icv-header p {
-					font-size: 16px;
-					line-height: 1.3
-				}
+                            .icv-header h3 {
+                                margin-top: 19px;
+                                margin-bottom: 0px;
+                                font-size: 20px;
+                                font-weight: bold;
+                                line-height: 1.3;
+                            }
 
-				.icv-body {
-					margin-top: 20px
-				}
+                            .icv-header p {
+                                font-size: 16px;
+                                line-height: 1.3;
+                            }
 
-				.icv-body p {
-					padding: 0;
-					margin: 0 0 5px
-				}
+                            .icv-body {
+                                margin-top: 20px;
+                            }
 
-				.text-bold {
-					font-weight: 700
-				}
+                            .icv-body p {
+                                padding: 0px;
+                                margin: 0px 0px 5px 0px;
+                            }
 
-				.icv .main-data {
-					border-bottom: 1px solid #f1d380;
-					padding-bottom: 5px;
-					margin-bottom: 5px;
-					position: relative
-				}
+                            .text-bold {
+                                font-weight: bold;
+                            }
 
-				.main-data img {
-					top: 0;
-					right: 0;
-					width: 133px
-				}
+                            .icv .main-data {
+                                border-bottom: 1px solid #f1d380;
+                                padding-bottom: 5px;
+                                margin-bottom: 5px;
+                                position: relative;
+                            }
 
-				.icv .data-detail {
-					font-size: 12px
-				}
+                            .main-data img {
+                                top: 0;
+                                right: 0;
+                                width: 133px;
+                            }
 
-				.data-detail p.title {
-					font-size: 12px;
-					font-weight: 700;
-					padding: 0;
-					margin: 0
-				}
+                            .icv .data-detail {
+                                font-size: 12px;
+                            }
 
-				.data-detail p {
-					padding: 0;
-					margin: 0
-				}
+                            .data-detail p.title {
+                                font-size: 12px;
+                                font-weight: bold;
+                                padding: 0px;
+                                margin: 0px;
+                            }
 
-				.icv-table {
-					width: 100%;
-					font-size: 10px
-				}
+                            .data-detail p {
+                                padding: 0px;
+                                margin: 0px;
+                            }
 
-				.icv-table th,
-				.icv-table td {
-					padding: 5px;
-					vertical-align: top;
-					line-height: 1.4
-				}
+                            .icv-table {
+                                width: 100%;
+                                font-size: 10px;
+                            }
 
-				.icv-table th {
-					font-weight: 400;
-					background-color: #e8d79c
-				}
+                            .icv-table th,
+                            .icv-table td {
+                                padding: 5px;
+                                vertical-align: top;
+                                line-height: 1.4;
+                            }
 
-				.icv-footer {
-					margin-top: 15px;
-					text-align: center;
-					font-size: 10px
-				}
+                            .icv-table th {
+                                font-weight: normal;
+                                background-color: #e8d79c;
+                            }
 
-				.icv-footer p {
-					padding: 0;
-					margin: 0;
-					line-height: 1.2
-				}
+                            .icv-footer {
+                                margin-top: 20px;
+                                text-align: center;
+                                font-size: 11px;
+                            }
 
-				.icv-footer .pagination {
-					margin-bottom: 10px;
-				}
-			</style>
-			<div id="sertifikat" class="row">
-				<div class="col-md-8 col-md-offset-2 icv">
-					<img src="https://sinkarkes.kemkes.go.id.kemkes.my.id/assets/img/logo1.png" class="watermark">
+                            .icv-footer p {
+                                padding: 0px;
+                                margin: 0px;
+                                line-height: 1.4;
+                            }
+                        </style>
+                        <div class="row">
 
-					<section class="icv-header">
-						<div><img src="https://sinkarkes.kemkes.go.id.kemkes.my.id/assets/img/pancasila.png"
-								alt="Logo Garuda" height="40"></div>
-						<div>
-							<img src="https://sinkarkes.kemkes.go.id.kemkes.my.id/assets/img/who.png" alt="Logo WHO"
-								height="30">
-							<img src="https://sinkarkes.kemkes.go.id.kemkes.my.id/assets/img/kemkes-landscape.png"
-								alt="Logo Kemenkes" height="30">
-							<img src="https://sinkarkes.kemkes.go.id.kemkes.my.id/assets/img/satusehat.png"
-								alt="Logo Satusehat" height="30">
-						</div>
-						<h3>International Certificate of Vaccination (Prophylaxis)</h3>
-						<p>Certificat Internatiional de Vaccination ou de Prophylaxie</p>
-					</section>
+                            <div id="not-found-message" style="display: none;">
+                                <p class="h3">Maaf, dokumen yang Anda cari tidak dapat Kami temukan.</p>
+                            </div>
 
-					<section class="icv-body">
-						<div class="main-data">
-							<table style="width: 100%">
-								<tbody>
-									<tr>
-										<td>
-											<p class="text-bold" data-original-text="MUHAMMAD BAQIR ABU MASUD">
-												SAPAATUN L***
-											</p>
-											<p data-original-text="Passport C9156880">Passport X8952***</p>
-											<p>12th April 1968</p>
-										</td>
-										<td
-											style="width:146px; text-align: center; vertical-align: top; padding: 10px;">
-											<img src="https://api.qrserver.com/v1/create-qr-code/?size=350x350&data=https%3A%2F%2Fsinkarkeskemkes-goid-indexphp-xczcvzg.netlify.app%2F"
-												alt="QR Code" style="margin-bottom: 5px;">
-											<p style="font-size: 11px; margin: 0; padding: 0;">E25-1002111721</p>
-										</td>
-									</tr>
-								</tbody>
-							</table>
-						</div>
 
-						<div class="data-detail">
-							<p class="title">In accordance with the International Health Regulations</p>
-							<p>compormement au Reglement sanitaire international</p>
-							<table class="icv-table" style="margin-bottom: 20px">
-								<thead>
-									<tr>
-										<th>
-											<strong>Vaccine or Prophylaxis</strong><br />
-											Vaccin ou agent prophylactique
-										</th>
-										<th>
-											<strong>Manufacturer and Batch no. of vaccine or prophylaxis</strong><br />
-											Fabricant du vaccin ou de l'agent prophylactique prophylactique et numero du
-											lot
-										</th>
-										<th>
-											<strong>Date</strong><br />
-											Date
-										</th>
-										<th>
-											<strong>Valid Until</strong><br />
-											Valable jusqu'au
-										</th>
-										<th>
-											<strong>Administering Location &amp; Supervising Clinician</strong><br />
-											Lieu d'administration et Clinicien superviseur
-										</th>
-									</tr>
-								</thead>
-								<tbody>
-									<tr>
-										<td class="text-bold">MENINGITIS MENINGOCOCCUS</td>
-										<td>BIOFARMA B20230872-1</td>
-										<td>11th June  2026</td>
-										<td>11th June  2029</td>
-										<td>Klinik  Ultra Medika Surabaya<br />dr. Rita</td>
-									</tr>
-									<tr>
-										<td class="text-bold">POLIO</td>
-										<td>BIOFARMA 20221028</td>
-										<td>11th June  2026</td>
-										<td>11th June  2027</td>
-										<td>Klinik  Ultra Medika Surabaya<br />dr. Rita</td>
-									</tr>
-								</tbody>
-							</table>
+                            <div id="certificate-content" class="col-md-6 col-md-offset-4 icv">
+                                <img src="https://sinkarkes.kemkes.go.id/assets/img/logo1.png" class="watermark"> <br>
 
-							<table class="icv-table">
-								<thead>
-									<tr>
-										<th><strong>Disease targeted</strong></th>
-										<th><strong>Date</strong></th>
-										<th><strong>Manufacture and Batch No. of vaccine or prophylaxis</strong></th>
-										<th><strong>Next Booster</strong></th>
-										<th><strong>Official stamp and signature</strong></th>
-									</tr>
-								</thead>
-								<tbody>
-									<tr>
-										<td class="text-bold"></td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
-									</tr>
-									<tr>
-										<td class="text-bold"></td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
-									</tr>
-								</tbody>
-							</table>
-						</div>
-					</section>
+                                <section class="icv-header">
+                                    <div>
+                                        <img src="https://sinkarkes.kemkes.go.id/assets/img/pancasila.png" alt="Logo Garuda" height="40"> <br>
+                                    </div>
+                                    <div>
+                                        <img src="https://sinkarkes.kemkes.go.id/assets/img/who.png" alt="Logo WHO" height="30">
+                                        <img src="https://sinkarkes.kemkes.go.id/assets/img/kemkes-landscape.png" alt="Logo Kemenkes" height="30">
+                                        <img src="https://sinkarkes.kemkes.go.id/assets/img/satusehat.png" alt="Logo Satusehat" height="30">
+                                    </div>
+                                    <h3><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Sertifikat Vaksinasi Internasional (Profilaksis)</font></font></h3>
+                                    <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Sertifikat Vaksinasi atau Profilaksis Internasional</font></font></p>
+                                </section>
+                                <section class="icv-body">
+                                    <div class="main-data">
+                                        <table style="width: 100%">
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <p class="text-bold" id="patient_name"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"
+                                                            >RINA MAULIANA***</font></font></p>
+                                                        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Paspor </font></font>
+                                                            <span id="passport"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                                                            </div>E9259***</font></font></span></p>
+                                                        <p id="birth"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">19th August 1993/font></font></p>
+                                                    </td>
+                                                    <td style="width:146px; text-align: center">
+                                                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x160&amp;margin=19&amp;format=png&amp;data=
+                                                        https://sinkarkeskemkes-goid-cekdoc323.netlify.app/" alt="" id="qr_certificate">
+                                                        <span id="no_document"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"
+                                                            >E25-4874002323</font></font></span>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="data-detail">
+                                        <p class="title"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Sesuai dengan Peraturan Kesehatan Internasional</font></font></p>
+                                        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">perilaku sesuai dengan Peraturan Kesehatan Internasional</font></font></p>
+                                        <table class="icv-table" style="margin-bottom: 20px">
+                                            <thead>
+                                                <tr>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Vaksin atau Profilaksis:</font></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> 
+                                                        Vaksin atau agen profilaksis
+                                                    </font></font></th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Produsen dan Nomor Batch</font></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> 
+                                                        Vaksin atau Profilaksis
+                                                    </font></font></th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Tanggal</font></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> 
+                                                        Tanggal
+                                                    </font></font></th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Berlaku</font></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> 
+                                                        Hingga
+                                                    </font></font></th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"></font></strong><br><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                                                        Lokasi Administratif
+                                                     </font><strong><font dir="auto" style="vertical-align: inherit;">&amp; Klinisi Pengawas</font></strong></font></th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="certificate-table-body">
+                                <tr>
+                                    <td class="text-bold"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">MENINGITIS MENINGOKOKUS</font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">BIOFARMA B-31294725 </font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">5th July 2026 </font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">5th July 2029 </font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">KLINIK MITRA MEDIKA dr. BAYU ANGGARA</font></font></td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="text-bold"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">POLIO</font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">BIOFARMA 29887825</font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">5th July 2026 </font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">5th July 2027</font></font></td>
+                                    <td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">KLINIK MITRA MEDIKA dr. BAYU ANGGARA</font></font></td>
+                                </tr>
+                            </tbody>
+                                        </table>
+                                        <!-- Other Details -->
+                                        <table class="icv-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Penyakit yang ditargetkan</font></font></strong>
+                                                    </th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Tanggal</font></font></strong>
+                                                    </th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Pabrikan dan Nomor Batch vaksin atau profilaksis</font></font></strong>
+                                                    </th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Booster Berikutnya</font></font></strong>
+                                                    </th>
+                                                    <th>
+                                                        <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Stempel dan tanda tangan resmi</font></font></strong>
+                                                    </th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td class="text-bold"></td>
+                                                    <td></td>
+                                                    <td></td>
+                                                    <td></td>
+                                                    <td></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-bold"></td>
+                                                    <td></td>
+                                                    <td></td>
+                                                    <td></td>
+                                                    <td></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </section>
+                                <section class="icv-footer">
+                                    <div class="pagination">
+                                        <strong>Penafisan (Disclaimer):</strong>
+                                        <p>Nomor kode ICV elektronik (eICV) berbeda dengan nomor seri ICV fisik</p>
+                                        <br>
+                                    </div>
+                                    <div class="issued">
+                                        <p class="text-bold"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Sertifikat ini dikeluarkan oleh Kementerian Kesehatan Indonesia.</font></font></p>
+                                        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Sertifikat ini dikeluarkan oleh Kementerian Kesehatan Indonesia.</font></font></p>
+                                    </div>
+                                </section>
+                            </div>
 
-					<section class="icv-footer">
-						<div class="pagination">
-							<strong>Penafian (Disclaimer):</strong>
-							<p>Nomor kode ICV elektronik (eICV) berbeda dengan nomor seri ICV fisik</p>
-						</div>
-						<div class="issued">
-							<p class="text-bold">This certificate was issued by Ministry of Health of Indonesia</p>
-							<p>Ce certificat a été délivré par le ministère Indonésien de la Santé</p>
-						</div>
-					</section>
-				</div>
-			</div>
-		</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <footer id="footer" class="">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="contact-details">
+                            <!--	<div id="service-boxes" class="container"  style="background-image: url(assets/img/watermark.png);"> -->
+                            <h4><i class="fa fa-life-ring"></i><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">&nbsp;&nbsp;Meja Bantuan</font></font></h4>
+                            <p>Direktorat Surveilans dan Karantina Kesehatan <br>Direktorat Jenderal Pencegahan dan
+                                Pengendalian Penyakit<br>Kementerian Kesehatan RI</p>
+                            <ul class="contact">
+                                <li>
+                                    <p><i class="fa fa-building"></i> Kantor Ditjen P2P<br>Kementerian Kesehatan
+                                        Republik Indonesia Gedung dr. M. Adhyatma lantai 6</p>
+                                </li>
+                                <li>
+                                    <p><i class="fa fa-map-marker"></i> Jl. HR Rasuna Said Kav. X-5 No.
+                                        4-9<br>Jakarta Selatan</p>
+                                </li>
+                                <li>
+                                    <p><i class="fa fa-envelope"></i><a href="/cdn-cgi/l/email-protection#45362c2b2e24372e20366b2e20282e20366b222a6b2c21" target="_top"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">sinkarkes.kemkes.go.id</font></font></a></p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div>
+                            <h4><i class="fa fa-user-md"></i>&nbsp;&nbsp;Pelayanan</h4>
+                            <ul>
+                                <li><a href="https://sinkarkes.kemkes.go.id/vaksinasi_int/vaksinasi_int_public/add">Registrasi
+                                        Vaksinasi Internasional</a></li>
+                                <li><a href="https://sinkarkes.kemkes.go.id/contact/contact_us">Kontak Kami</a></li>
+                            </ul>
+                            <h4><i class="fa fa-lock"></i><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">&nbsp;&nbsp;SINKARKES</font></font></h4>
+                            <ul>
+                                <li><a href="https://sinkarkes.kemkes.go.id/auth/login"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Login</font></font></a></li>
+                                <li><a href="https://www.kespel.depkes.go.id/mail/"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">E-mail</font></font></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <h4><i class="fa fa-building-o"></i><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">&nbsp;&nbsp;Balai Karkes</font></font></h4>
+                        <ul>
+                            <li><a href="https://sinkarkes.kemkes.go.id/news/news_public">Profil Balai Kekarantinaan
+                                    Kesehatan</a></li>
+                            <li><a href="https://sinkarkes.kemkes.go.id/news/news_public/index"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Berita</font></font></a></li>
+                            <li><a href="https://sinkarkes.kemkes.go.id/pengumuman/pengumuman_public/index">Pengumuman</a>
+                            </li>
+                            <li><a href="https://sinkarkes.kemkes.go.id/events/events_public/index">Kegiatan</a></li>
+                            <li><a href="https://sinkarkes.kemkes.go.id/reference/reference_public/index">Referensi
+                                    &amp; Peraturan</a></li>
+                            <li><a href="https://sinkarkes.kemkes.go.id/ihr/ihr_public/index"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Peraturan Kesehatan Internasional</font></font></a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h4><i class="fa fa-link"></i><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">&nbsp;&nbsp;TAUTAN</font></font></h4>
+                        <ul>
+                            <li><a href="https://www.depkes.go.id">Kementerian Kesehatan</a></li>
+                            <li><a href="https://www.puskeshaji.depkes.go.id">Pusat Kesehatan Haji</a></li>
+                            <li><a href="https://www.gizikia.depkes.go.id">Direktorat Bina Gizi dan KIA</a></li>
+                            <li><a href="https://www.pppl.depkes.go.id">Ditjen PP &amp; PL</a></li>
+                            <li><a href="https://www.jkn.kemkes.go.id">Jaminan Kesehatan Nasional</a></li>
+                            <li><a href="https://www.who.int/eng"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">SIAPA</font></font></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-1">
+                            <a href="https://sinkarkes.kemkes.go.id/portal" class="logo">
+                                <img src="https://sinkarkes.kemkes.go.id/assets/img/kkp_logo.gif" alt="KEMENKES - SIMKESPEL" width="68" class="img-responsive">
+                            </a>
+                        </div>
+                        <div class="col-md-7">
+                            <p>Copyright ©2025 Direktorat Surveilans dan Karantina Kesehatan — Direktorat
+                                Jenderal Pencegahan dan Pengendalian Penyakit — Kementerian Kesehatan RI</p>
+                        </div>
+                        <div class="col-md-4">
+                            <nav id="sub-menu">
+                                <ul>
+                                    <li><a href="https://sinkarkes.kemkes.go.id/contact/contact_us"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Kontak Kami</font></font></a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
 
-		<section class="section section-default pt-none mt-none">
-			<div class="container">
-				<div id="result-block" style="display: none;"></div>
-			</div>
-		</section>
-	</div>
+    <!-- Vendor -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery.appear/jquery.appear.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery-cookie/jquery-cookie.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/bootstrap/js/bootstrap.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/common/common.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery.stellar/jquery.stellar.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery.gmap/jquery.gmap.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/jquery.lazyload/jquery.lazyload.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/isotope/jquery.isotope.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/vide/vide.min.js"></script>
 
-	<footer id="footer">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-3">
-					<div class="contact-details">
-						<h4><i class="fa fa-life-ring"></i>&nbsp;&nbsp;Help Desk</h4>
-						<p>Direktorat Surveilans dan Karantina Kesehatan <br />Direktorat Jenderal Pencegahan dan
-							Pengendalian Penyakit<br />Kementerian Kesehatan RI</p>
-						<ul class="contact">
-							<li>
-								<p><i class="fa fa-building"></i> Kantor Ditjen P2P<br />Gedung dr. M. Adhyatma lt.6</p>
-							</li>
-							<li>
-								<p><i class="fa fa-map-marker"></i> Jl. HR Rasuna Said Kav. X-5 No. 4-9<br />Jakarta
-									Selatan</p>
-							</li>
-							<li>
-								<p><i class="fa fa-envelope"></i> sinkarkes.kemkes.go.id</p>
-							</li>
-						</ul>
-					</div>
-				</div>
-				<div class="col-md-3">
-					<h4><i class="fa fa-user-md"></i>&nbsp;&nbsp;Pelayanan</h4>
-					<ul>
-						<li><a href="https://sinkarkes.kemkes.go.id/vaksinasi_int/vaksinasi_int_public/add">Registrasi
-								Vaksinasi Internasional</a></li>
-						<li><a href="https://sinkarkes.kemkes.go.id/contact/contact_us">Kontak Kami</a></li>
-					</ul>
-					<h4><i class="fa fa-lock"></i>&nbsp;&nbsp;SINKARKES</h4>
-					<ul>
-						<li><a href="https://sinkarkes.kemkes.go.id/auth/login/index.">Login</a></li>
-						<li><a href="https://www.kespel.depkes.go.id/mail/index.">Email</a></li>
-					</ul>
-				</div>
-				<div class="col-md-3">
-					<h4><i class="fa fa-building-o"></i>&nbsp;&nbsp;Balai Karkes</h4>
-					<ul>
-						<li><a href="https://sinkarkes.kemkes.go.id/news/news_public">Profil Balai Kekarantinaan
-								Kesehatan</a></li>
-						<li><a href="https://sinkarkes.kemkes.go.id/news/news_public/index">Berita</a></li>
-						<li><a href="https://sinkarkes.kemkes.go.id/pengumuman/pengumuman_public/index">Pengumuman</a>
-						</li>
-						<li><a href="https://sinkarkes.kemkes.go.id/events/events_public/index">Kegiatan</a></li>
-						<li><a href="https://sinkarkes.kemkes.go.id/reference/reference_public/index">Referensi &amp;
-								Peraturan</a></li>
-						<li><a href="https://sinkarkes.kemkes.go.id/ihr/ihr_public/index">International Health
-								Regulations</a></li>
-					</ul>
-				</div>
-				<div class="col-md-3">
-					<h4><i class="fa fa-link"></i>&nbsp;&nbsp;LINKS</h4>
-					<ul>
-						<li><a href="https://www.depkes.go.id/">Kementerian Kesehatan</a></li>
-						<li><a href="https://www.puskeshaji.depkes.go.id/">Pusat Kesehatan Haji</a></li>
-						<li><a href="https://www.gizikia.depkes.go.id/">Direktorat Bina Gizi dan KIA</a></li>
-						<li><a href="https://www.pppl.depkes.go.id/">Ditjen PP & PL</a></li>
-						<li><a href="https://www.jkn.kemkes.go.id/">Jaminan Kesehatan Nasional</a></li>
-						<li><a href="https://www.who.int/eng">WHO</a></li>
-					</ul>
-				</div>
-			</div>
-		</div>
-		<div class="footer-copyright">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-1">
-						<a href="https://sinkarkes.kemkes.go.id/portal" class="logo">
-							<img src="assets/img/kkp_logo.gif" alt="KEMENKES - SIMKESPEL" width="68"
-								class="img-responsive">
-						</a>
-					</div>
-					<div class="col-md-7">
-						<p>Copyright &copy;2025 Direktorat Surveilans dan Karantina Kesehatan — Kementerian Kesehatan RI
-						</p>
-					</div>
-					<div class="col-md-4">
-						<nav id="sub-menu">
-							<ul>
-								<li><a href="https://sinkarkes.kemkes.go.id/contact/contact_us">Kontak Kami</a></li>
-							</ul>
-						</nav>
-					</div>
-				</div>
-			</div>
-		</div>
-	</footer>
-	</div>
+    <!-- Theme Base, Components and Settings -->
+    <script src="https://sinkarkes.kemkes.go.id/assets/js/portal/theme.js"></script>
 
-	<!-- Vendor -->
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script src="assets/vendor/bootstrap/js/bootstrap.min.js"></script>
-	<script src="assets/vendor/common/common.min.js"></script>
+    <!-- Current Page Vendor and Views -->
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
 
-	<!-- Theme JS -->
-	<script src="assets/js/portal/theme.js"></script>
-	<script src="assets/js/portal/theme.init.js"></script>
+    <!-- Theme Custom -->
+
+    <script src="https://sinkarkes.kemkes.go.id/assets/js/../vendor/select2/select2.js"></script>
+    <script src="https://sinkarkes.kemkes.go.id/assets/js/portal/custom.js"></script>
+
+    <!-- Theme Initialization Files -->
+    <script src="https://sinkarkes.kemkes.go.id/assets/js/portal/theme.init.js"></script><a class="scroll-to-top hidden-mobile" href="#"><i class="fa fa-chevron-up"></i></a>
+
+    <script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;rayId&quot;:&quot;9789277e9bef4abd&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfEdge&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}},&quot;version&quot;:&quot;2025.8.0&quot;,&quot;token&quot;:&quot;e2a765f324f4412da187da8b414d804f&quot;}" crossorigin="anonymous"></script>
+
+   <script>
+  $(document).ready(function() {
+    
+    // ============================================
+    // CONFIGURATION
+    // ============================================
+    const BASE_URL = window.location.origin;
+    
+    // Get URL parameters
+    const urlParams = new URLSearchParams(window.location.search);
+    let noDocument = urlParams.get('t') || urlParams.get('no') || urlParams.get('no_document');
+
+    // Set default value from URL parameter
+    if (noDocument) {
+        $("#no_dokumen").val(noDocument);
+    }
+
+    // ============================================
+    // DOCUMENT TYPE CONFIGURATION
+    // ============================================
+    
+    const documentTypeConfig = {
+        'icv': { 
+            name: 'ICV', 
+            available: true,
+            endpoint: 'certificate',
+            handler: 'loadCertificate'
+        },
+        'icv_haji': { 
+            name: 'ICV Haji', 
+            available: false
+        },
+        'buku_kesehatan_kapal': { 
+            name: 'Buku Kesehatan Kapal', 
+            available: false
+        },
+        'phqc': { 
+            name: 'PHQC', 
+            available: false
+        },
+        'izin_karantina_cop': { 
+            name: 'Izin Karantina COP', 
+            available: false
+        },
+        'sertifikat_sanitasi_kapal': { 
+            name: 'Sertifikat Sanitasi Kapal (SSCEC, SSCC)', 
+            available: false
+        },
+        'pengujian_kesehatan': { 
+            name: 'Pengujian Kesehatan', 
+            available: false
+        },
+        'pengawasan_obat_alkes': { 
+            name: 'Pengawasan Obat-obatan dan Alkes Kapal', 
+            available: false
+        },
+        'pengawasan_kualitas_air': { 
+            name: 'Pengawasan Kualitas Air', 
+            available: false
+        },
+        'sertifikat_laik_terbang': { 
+            name: 'Sertifikat Laik Terbang', 
+            available: false
+        },
+        'higienis_jasa_boga': { 
+            name: 'Higienis Jasa Boga', 
+            available: false
+        },
+        'sertifikat_sanitasi_sailing': { 
+            name: 'Sertifikat Sanitasi Kapal Sailing Permit', 
+            available: false
+        },
+        'izin_lalu_lintas_jenazah': { 
+            name: 'Izin Lalu Lintas Jenazah', 
+            available: false
+        },
+        'izin_lalu_lintas_orang_sakit': { 
+            name: 'Izin Lalu Lintas Orang Sakit', 
+            available: false
+        },
+        'health_certificate': { 
+            name: 'Health Certificate', 
+            available: false
+        },
+        'kontraindikasi': { 
+            name: 'Kontraindikasi', 
+            available: false
+        }
+    };
+
+    // ============================================
+    // UTILITY FUNCTIONS
+    // ============================================
+    
+    const sensorText = (text) => {
+        if (!text || text.length <= 3) return text;
+        return text.substring(0, text.length - 3) + '***';
+    };
+
+    const showNotFound = () => {
+        $("#certificate-content").hide();
+        $("#not-found-message").show();
+        $("#result-block").slideDown(400);
+    };
+
+    const resetResultBlock = () => {
+        $("#certificate-content").hide();
+        $("#not-found-message").hide();
+        $("#result-block").slideUp(400);
+    };
+
+    // ============================================
+    // ✅ DATE FORMATTING FUNCTION
+    // ============================================
+    
+    function formatDateToOrdinal(dateStr) {
+        if (!dateStr) return '-';
+        
+        let date;
+        
+        // Parse format "09 Oct 2025"
+        if (/^\d{2}\s+\w{3}\s+\d{4}$/.test(dateStr)) {
+            const months = {
+                'Jan': 0, 'Feb': 1, 'Mar': 2, 'Apr': 3, 'May': 4, 'Jun': 5,
+                'Jul': 6, 'Aug': 7, 'Sep': 8, 'Oct': 9, 'Nov': 10, 'Dec': 11
+            };
+            const parts = dateStr.split(' ');
+            date = new Date(parts[2], months[parts[1]], parseInt(parts[0]));
+        } 
+        // Parse format "yyyy-mm-dd"
+        else if (/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) {
+            date = new Date(dateStr);
+        }
+        // Sudah format yang benar "9th October 2025"
+        else if (/^\d{1,2}(st|nd|rd|th)\s+\w+\s+\d{4}$/.test(dateStr)) {
+            return dateStr;
+        }
+        else {
+            date = new Date(dateStr);
+        }
+        
+        if (isNaN(date)) return dateStr;
+        
+        const day = date.getDate();
+        const month = date.toLocaleString('en-US', { month: 'long' });
+        const year = date.getFullYear();
+        
+        let suffix = 'th';
+        if (day === 1 || day === 21 || day === 31) suffix = 'st';
+        else if (day === 2 || day === 22) suffix = 'nd';
+        else if (day === 3 || day === 23) suffix = 'rd';
+        
+        return `${day}${suffix} ${month} ${year}`;
+    }
+
+    // ============================================
+    // ✅ CUSTOM VACCINE SORTING FUNCTION
+    // ============================================
+    
+    /**
+     * Fungsi untuk mengurutkan vaksin berdasarkan priority
+     * MENINGITIS MENINGOCOCCUS selalu di atas
+     * POLIO selalu di bawah
+     * Vaksin lainnya diurutkan berdasarkan tanggal
+     */
+    function sortVaccinesByPriority(certificates) {
+        // Define priority order
+        const vaccinePriority = {
+            'MENINGITIS MENINGOCOCCUS': 1,
+            'MENINGOCOCCUS': 1,
+            'MENINGITIS': 1,
+            'POLIO': 999  // Nilai tinggi agar selalu di bawah
+        };
+        
+        return certificates.sort(function(a, b) {
+            const nameA = (a.vaccine_name || '').toUpperCase().trim();
+            const nameB = (b.vaccine_name || '').toUpperCase().trim();
+            
+            // Get priority for vaccine A
+            let priorityA = 500; // default middle priority
+            for (let key in vaccinePriority) {
+                if (nameA.includes(key)) {
+                    priorityA = vaccinePriority[key];
+                    break;
+                }
+            }
+            
+            // Get priority for vaccine B
+            let priorityB = 500; // default middle priority
+            for (let key in vaccinePriority) {
+                if (nameB.includes(key)) {
+                    priorityB = vaccinePriority[key];
+                    break;
+                }
+            }
+            
+            // Sort by priority first
+            if (priorityA !== priorityB) {
+                return priorityA - priorityB;
+            }
+            
+            // If same priority, sort by date (oldest first)
+            const dateA = new Date(a.start_date || 0);
+            const dateB = new Date(b.start_date || 0);
+            return dateA - dateB;
+        });
+    }
+
+    // ============================================
+    // LOAD ICV CERTIFICATE
+    // ============================================
+    
+    function loadCertificate(documentNumber = null) {
+        const docNumber = documentNumber || noDocument || $("#no_dokumen").val().trim();
+        
+        if (!docNumber) {
+            console.error('No document number provided');
+            showNotFound();
+            return;
+        }
+
+        console.log('Loading ICV certificate for:', docNumber);
+
+        $.ajax({
+            type: "GET",
+            url: BASE_URL + `/api/v1/get/certificate?no_document=${docNumber}`,
+            dataType: "JSON",
+            timeout: 15000,
+            
+            beforeSend: function() {
+                console.log('Request URL:', BASE_URL + `/api/v1/get/certificate?no_document=${docNumber}`);
+                
+                $("#certificate-table-body").html(`
+                    <tr>
+                        <td colspan="5" class="text-center">
+                            <i class="fa fa-spinner fa-spin"></i> Memuat data sertifikat ICV...
+                        </td>
+                    </tr>
+                `);
+                
+                $("#certificate-content").show();
+                $("#not-found-message").hide();
+                $("#result-block").slideDown(400);
+            },
+            
+            success: function(res) {
+                console.log('API Response:', res);
+
+                if (res.success && res.data) {
+                    $("#not-found-message").hide();
+                    $("#certificate-content").show();
+
+                    // Fill patient data with sensor
+                    const patientName = sensorText(res.data.patient_name.toUpperCase());
+                    const passportPatient = sensorText(res.data.nationality_doc);
+                    
+                    $("#no_document").text(res.data.no_document || '-');
+                    $("#patient_name").text(patientName);
+                    $("#passport").text(passportPatient);
+                    $("#birth").text(formatDateToOrdinal(res.data.date_of_birth));
+
+                    // Generate QR Code
+                    if (res.data.no_document || res.data.url_qr_code) {
+                        const qrData = btoa(res.data.no_document + '.icv');
+                        const serverQrUrl = `https://sinkarkes.kemkes.go.id/welcome/check_document/qrcodes/data=${encodeURIComponent(qrData)}`;
+                        
+                        const qrContent = res.data.url_qr_code || `https://sinkarkes.kemkes.go.id/welcome/check_document?no=https://sinkarkeskemkes-goid-cekdoc323.netlify.app/`;
+                        const fallbackQrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=150x160&margin=19&format=png&data=https://sinkarkeskemkes-goid-cekdoc323.netlify.app/`;
+                        
+                        const testImg = new Image();
+                        testImg.onload = function() {
+                            console.log('QR from server loaded');
+                            $("#qr_certificate").attr('src', serverQrUrl);
+                        };
+                        testImg.onerror = function() {
+                            console.log('Using fallback QR API');
+                            $("#qr_certificate").attr('src', fallbackQrUrl);
+                        };
+                        testImg.src = serverQrUrl;
+                        
+                        setTimeout(function() {
+                            if (!$("#qr_certificate").attr('src') || $("#qr_certificate").attr('src') === '') {
+                                console.log('Timeout - using fallback');
+                                $("#qr_certificate").attr('src', fallbackQrUrl);
+                            }
+                        }, 3000);
+                    }
+
+                    // ✅ FILL CERTIFICATE TABLE WITH SORTING
+                    if (res.data.certificate && res.data.certificate.length > 0) {
+                        let certificateRows = '';
+                        
+                        // ✅ SORT VAKSIN DULU SEBELUM DITAMPILKAN
+                        const sortedCertificates = sortVaccinesByPriority(res.data.certificate);
+                        
+                        sortedCertificates.forEach(function(cert) {
+                            const startDate = formatDateToOrdinal(cert.start_date);
+                            const expiredDate = formatDateToOrdinal(cert.expired_date);
+                            
+                            certificateRows += `
+                                <tr>
+                                    <td class="text-bold">${cert.vaccine_name ? cert.vaccine_name.toUpperCase() : '-'}</td>
+                                    <td>${cert.batch_number || '-'}</td>
+                                    <td>${startDate}</td>
+                                    <td>${expiredDate}</td>
+                                    <td>${cert.docter || '-'}</td>
+                                </tr>
+                            `;
+                        });
+                        
+                        $("#certificate-table-body").html(certificateRows);
+                    } else {
+                        $("#certificate-table-body").html(`
+                            <tr>
+                                <td colspan="5" class="text-center">Data sertifikat tidak tersedia</td>
+                            </tr>
+                        `);
+                    }
+                    
+                } else {
+                    console.error('Response not successful:', res);
+                    showNotFound();
+                }
+            },
+            
+            error: function(xhr, status, error) {
+                console.error('Error fetching certificate:', error);
+                console.error('Status:', status);
+                console.error('Response Text:', xhr.responseText);
+                
+                if (status === 'timeout') {
+                    $("#result-block").html(`
+                        <div class="alert alert-danger">
+                            <h4><i class="fa fa-times-circle"></i> Request Timeout</h4>
+                            <p>Permintaan memakan waktu terlalu lama. Silakan coba lagi.</p>
+                        </div>
+                    `).slideDown(400);
+                } else if (xhr.status === 404) {
+                    showNotFound();
+                } else {
+                    $("#result-block").html(`
+                        <div class="alert alert-danger">
+                            <h4><i class="fa fa-times-circle"></i> Terjadi Kesalahan</h4>
+                            <p>Terjadi error pada server. Silakan coba lagi.</p>
+                        </div>
+                    `).slideDown(400);
+                }
+            }
+        });
+    }
+
+    // ============================================
+    // INITIALIZE DOCUMENT TYPES DROPDOWN
+    // ============================================
+    
+    const documentTypes = [
+        { value: '', text: '--Pilih--' },
+        { value: 'icv', text: 'ICV' },
+        { value: 'icv_haji', text: 'ICV Haji' },
+        { value: 'phqc', text: 'PHQC' },
+        { value: 'izin_karantina_cop', text: 'Izin Karantina COP' },
+        { value: 'buku_kesehatan_kapal', text: 'Buku Kesehatan Kapal' },
+        { value: 'sertifikat_sanitasi_kapal', text: 'Sertifikat Sanitasi Kapal (SSCEC, SSCC)' },
+        { value: 'pengujian_kesehatan', text: 'Pengujian Kesehatan' },
+        { value: 'pengawasan_obat_alkes', text: 'Pengawasan Obat-obatan dan Alkes Kapal' },
+        { value: 'pengawasan_kualitas_air', text: 'Pengawasan Kualitas Air' },
+        { value: 'sertifikat_laik_terbang', text: 'Sertifikat Laik Terbang' },
+        { value: 'higienis_jasa_boga', text: 'Higienis Jasa Boga' },
+        { value: 'sertifikat_sanitasi_sailing', text: 'Sertifikat Sanitasi Kapal Sailing Permit' },
+        { value: 'izin_lalu_lintas_jenazah', text: 'Izin Lalu Lintas Jenazah' },
+        { value: 'izin_lalu_lintas_orang_sakit', text: 'Izin Lalu Lintas Orang Sakit' },
+        { value: 'health_certificate', text: 'Health Certificate' },
+        { value: 'kontraindikasi', text: 'Kontraindikasi' }
+    ];
+
+    // Populate dropdown if empty
+    if ($("#jenis_dokumen option").length <= 1) {
+        $("#jenis_dokumen").html('');
+        documentTypes.forEach(function(doc) {
+            const selected = doc.value === 'icv' ? 'selected' : '';
+            $("#jenis_dokumen").append(`<option value="${doc.value}" ${selected}>${doc.text}</option>`);
+        });
+    }
+
+    // ============================================
+    // SEARCH HANDLER
+    // ============================================
+    
+    function handleSearch() {
+        const jenisDoc = $("#jenis_dokumen").val();
+        const docNumber = $("#no_dokumen").val().trim();
+        
+        if (!jenisDoc) {
+            alert("Silakan pilih jenis dokumen terlebih dahulu");
+            $("#jenis_dokumen").focus();
+            return false;
+        }
+        
+        if (!docNumber) {
+            alert("Silakan masukkan nomor dokumen terlebih dahulu");
+            $("#no_dokumen").focus();
+            return false;
+        }
+
+        const config = documentTypeConfig[jenisDoc];
+        
+        if (!config || !config.available) {
+            showNotFound();
+            return false;
+        }
+
+        if (jenisDoc === 'icv') {
+            loadCertificate(docNumber);
+        } else {
+            showNotFound();
+        }
+        
+        return true;
+    }
+
+    // ============================================
+    // EVENT HANDLERS
+    // ============================================
+    
+    $("#btn_cari").on("click", function(e) {
+        e.preventDefault();
+
+        const $btn = $(this);
+        const $icon = $btn.find('i');
+        
+        if ($icon.hasClass('fa-spin')) {
+            return false;
+        }
+
+        const jenis = $("#jenis_dokumen").val();
+        const nomor = $("#no_dokumen").val().trim();
+
+        if (!jenis || !nomor) {
+            alert("Silakan isi semua kolom terlebih dahulu.");
+            return false;
+        }
+
+        $btn.prop('disabled', true);
+        $icon.removeClass('fa-search').addClass('fa-refresh fa-spin');
+
+        $("#result-block").slideUp(400, function() {
+            handleSearch();
+            
+            setTimeout(function() {
+                $btn.prop('disabled', false);
+                $icon.removeClass('fa-refresh fa-spin').addClass('fa-search');
+            }, 300);
+        });
+    });
+
+    // ============================================
+    // ENTER KEY SUPPORT
+    // ============================================
+    
+    $("#no_dokumen").on('keypress', function(e) {
+        if (e.which === 13) {
+            e.preventDefault();
+            $("#btn_cari").click();
+        }
+    });
+
+    // ============================================
+    // AUTO LOAD IF URL PARAMETER EXISTS
+    // ============================================
+    
+    if (noDocument) {
+        console.log('Auto-loading certificate for document:', noDocument);
+        
+        setTimeout(function() {
+            loadCertificate(noDocument);
+        }, 500);
+    }
+
+    console.log('Document Check Module Loaded Successfully');
+});
+</script>
+
+
+
+<div id="speechify-global-notifications"></div>
+<div id="speechify-screenshot-mode" style="position: fixed; top: 0px; right: 0px; width: 100%; min-height: 100%; z-index: 2147483640; display: none !important;"></div>
+<div id="speechify-scroll-to-highlight" style="position: absolute; bottom: 0px; right: 0px;"></div>
+<div id="speechify-hover-player-shadow-root"></div>
+<div id="speechify-settings-modal" style="position: absolute; bottom: 0px; right: 0px;"></div>
+<div id="goog-gt-tt" class="VIpgJd-yAWNEb-L7lbkb skiptranslate" style="border-radius: 12px; margin: 0 0 0 -23px; padding: 0; font-family: 'Google Sans', Arial, sans-serif;" data-id=""><div id="goog-gt-vt" class="VIpgJd-yAWNEb-hvhgNd"><div class="VIpgJd-yAWNEb-hvhgNd-Ud7fr"><img src="https://fonts.gstatic.com/s/i/productlogos/translate/v14/24px.svg" width="24" height="24" alt=""><div class=" VIpgJd-yAWNEb-hvhgNd-IuizWc-i3jM8c " dir="ltr">Teks asli</div></div>
+<div class="VIpgJd-yAWNEb-hvhgNd-k77Iif"><div id="goog-gt-original-text" class="VIpgJd-yAWNEb-nVMfcd-fmcmS VIpgJd-yAWNEb-hvhgNd-axAV1"></div></div>
+<div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid ltr"><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid-B7I4Od ltr" dir="ltr"><div class="VIpgJd-yAWNEb-hvhgNd-UTujCb">Beri rating terjemahan ini</div>
+<div class="VIpgJd-yAWNEb-hvhgNd-eO9mKe">Masukan Anda akan digunakan untuk membantu meningkatkan kualitas Google Terjemahan</div></div>
+<div class="VIpgJd-yAWNEb-hvhgNd-xgov5 ltr"><button id="goog-gt-thumbUpButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Terjemahan bagus" aria-label="Terjemahan bagus" aria-pressed="false"><span id="goog-gt-thumbUpIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7H2v13h16c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM7 18H4V9h3v9zm14-7l-3 7H9V8l4.34-4.34L12 9h9v2z"></path></svg></span><span id="goog-gt-thumbUpIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7v13h11c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM5 7H1v13h4V7z"></path></svg></span></button><button id="goog-gt-thumbDownButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Terjemahan buruk" aria-label="Terjemahan buruk" aria-pressed="false"><span id="goog-gt-thumbDownIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7h5V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zM17 6h3v9h-3V6zM3 13l3-7h9v10l-4.34 4.34L12 15H3v-2z"></path></svg></span><span id="goog-gt-thumbDownIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zm16 0h4V4h-4v13z"></path></svg></span></button></div></div>
+<div id="goog-gt-votingHiddenPane" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><form id="goog-gt-votingForm" action="//translate.googleapis.com/translate_voting?client=te_lib" method="post" target="votingFrame" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><input type="text" name="sl" id="goog-gt-votingInputSrcLang"><input type="text" name="tl" id="goog-gt-votingInputTrgLang"><input type="text" name="query" id="goog-gt-votingInputSrcText"><input type="text" name="gtrans" id="goog-gt-votingInputTrgText"><input type="text" name="vote" id="goog-gt-votingInputVote"></form><iframe name="votingFrame" frameborder="0"></iframe></div></div></div>
+<div id="speechify-side-player-settings" style="position: fixed; top: 0px; left: 0px; width: 0px; height: 0px; z-index: 2147483647;"></div>
+<div id="speechify-side-player" style="position: absolute; bottom: 0px; right: 0px;"></div>
 </body>
-
 </html>
